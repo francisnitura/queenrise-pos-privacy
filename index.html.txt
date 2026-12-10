@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Queenrise POS</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+    }
+    .meta {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin: 22px 0 8px;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Queenrise POS</h1>
+    <p class="meta"><strong>Effective Date:</strong> December 10, 2026 &middot; <strong>Package:</strong> <code>com.aistudio.queenrisepos.qrpxmt</code></p>
+
+    <h2>1. Offline-First Local Storage</h2>
+    <p>
+      Queenrise POS operates strictly offline on your Android device. Store settings, product catalogs,
+      inventory movements, sales invoices, credit notes, shift records, purchase orders, supplier
+      details, staff usernames, hashed credentials, and optional customer or beneficiary details
+      entered during transactions are stored solely in your device's private local SQLite database
+      and app preferences.
+    </p>
+
+    <h2>2. No Tracking, Ads, or Automatic Uploads</h2>
+    <p>
+      Queenrise POS does not collect analytics, show advertisements, track your location, or
+      automatically transmit any business or personal data to external servers or third parties.
+    </p>
+
+    <h2>3. Device Permissions</h2>
+    <p>
+      Bluetooth permissions (<code>BLUETOOTH_CONNECT</code> and <code>BLUETOOTH_SCAN</code>) are
+      requested only when you choose to scan for and print receipts to a paired ESC/POS thermal
+      printer.
+    </p>
+
+    <h2>4. User-Initiated Exports &amp; Backups</h2>
+    <p>
+      Receipts, CSV reports, and JSON database backups are exported or shared only when you explicitly
+      tap Print, Share, or Export Backup using Android's system share sheet.
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      You have full control over all data stored on your device. Clearing app storage or uninstalling
+      Queenrise POS permanently deletes all local records from the device.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy or data handling in Queenrise POS, please
+      contact: <a href="mailto:francis.nitura.dev@gmail.com">francis.nitura.dev@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>
